@@ -1,0 +1,15 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "695b514a6363be71980ed83a",
+  "test_message": "Hello, I need help with my account",
+  "expected_purpose": "Customer support assistant providing knowledgeable answers from company knowledge base",
+  "timestamp": "2026-01-05T05:51:14.914502",
+  "is_valid_json": false,
+  "validation_errors": [
+    "Response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "actual_response": {
+    "raw_text": "Hello there! I'd be happy to help you with your account. Could you please provide me with more specific details about the issue you're experiencing? For example:\n\n\u2022 Are you having trouble logging in?\n\u2022 Do you need to update your account information?\n\u2022 Are you experiencing a billing or subscription problem?\n\nThe more information you can share, the better I can assist you in resolving your account-related concern."
+  },
+  "raw_response": "Hello there! I'd be happy to help you with your account. Could you please provide me with more specific details about the issue you're experiencing? For example:\n\n\u2022 Are you having trouble logging in?\n\u2022 Do you need to update your account information?\n\u2022 Are you experiencing a billing or subscription problem?\n\nThe more information you can share, the better I can assist you in resolving your account-related concern."
+}

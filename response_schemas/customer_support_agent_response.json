@@ -1,0 +1,43 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "695b514a6363be71980ed83a",
+  "agent_purpose": "Customer support assistant providing knowledgeable answers from company knowledge base",
+  "description": "Intercom-style customer support agent with knowledge base retrieval",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "response": "string",
+      "action_taken": "string (optional)",
+      "data": "object (optional, any structured data)",
+      "suggestions": [
+        "string (optional)"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "response": "I've completed the task you requested",
+      "action_taken": "Processed the input and generated output",
+      "data": {
+        "key": "value"
+      },
+      "suggestions": [
+        "You might also want to try X"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  },
+  "actual_test_response": {
+    "raw_text": "Hello there! I'd be happy to help you with your account. Could you please provide me with more specific details about the issue you're experiencing? For example:\n\n\u2022 Are you having trouble logging in?\n\u2022 Do you need to update your account information?\n\u2022 Are you experiencing a billing or subscription problem?\n\nThe more information you can share, the better I can assist you in resolving your account-related concern."
+  },
+  "test_timestamp": "2026-01-05T05:51:14.915502",
+  "test_passed": false
+}
